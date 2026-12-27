@@ -1,4 +1,6 @@
-# Matrix_Calculator
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="Matrix_Calculator — Matrix operations with step-by-step help">
+</h1>
 
 <p align="center">
 
